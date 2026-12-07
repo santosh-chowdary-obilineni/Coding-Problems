@@ -67,10 +67,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0784-letter-case-permutation](https://github.com/santosh-chowdary-obilineni/Coding-Problems/tree/master/0784-letter-case-permutation) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/santosh-chowdary-obilineni/Coding-Problems/tree/master/1071-greatest-common-divisor-of-strings) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/santosh-chowdary-obilineni/Coding-Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/santosh-chowdary-obilineni/Coding-Problems/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Greedy
 |  |
 | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/santosh-chowdary-obilineni/Coding-Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/santosh-chowdary-obilineni/Coding-Problems/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/santosh-chowdary-obilineni/Coding-Problems/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Sorting
@@ -133,4 +135,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/santosh-chowdary-obilineni/Coding-Problems/tree/master/0785-is-graph-bipartite) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/santosh-chowdary-obilineni/Coding-Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->
