@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/santosh-chowdary-obilineni/Coding-Problems/tree/master/0001-two-sum) |
 | [0078-subsets](https://github.com/santosh-chowdary-obilineni/Coding-Problems/tree/master/0078-subsets) |
 | [0130-surrounded-regions](https://github.com/santosh-chowdary-obilineni/Coding-Problems/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/santosh-chowdary-obilineni/Coding-Problems/tree/master/0200-number-of-islands) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/santosh-chowdary-obilineni/Coding-Problems/tree/master/0001-two-sum) |
 | [3238-find-the-number-of-winning-players](https://github.com/santosh-chowdary-obilineni/Coding-Problems/tree/master/3238-find-the-number-of-winning-players) |
 ## Counting
 |  |
