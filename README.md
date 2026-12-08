@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/santosh-chowdary-obilineni/Coding-Problems/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/santosh-chowdary-obilineni/Coding-Problems/tree/master/1020-number-of-enclaves) |
 | [2105-watering-plants-ii](https://github.com/santosh-chowdary-obilineni/Coding-Problems/tree/master/2105-watering-plants-ii) |
+| [2256-minimum-average-difference](https://github.com/santosh-chowdary-obilineni/Coding-Problems/tree/master/2256-minimum-average-difference) |
 | [3238-find-the-number-of-winning-players](https://github.com/santosh-chowdary-obilineni/Coding-Problems/tree/master/3238-find-the-number-of-winning-players) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/santosh-chowdary-obilineni/Coding-Problems/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Two Pointers
@@ -139,4 +140,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/santosh-chowdary-obilineni/Coding-Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/santosh-chowdary-obilineni/Coding-Problems/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
